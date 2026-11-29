@@ -1,0 +1,368 @@
+{
+  "users": [
+    {
+      "id": "6f44d89fe154",
+      "name": "Administrador",
+      "email": "admin@orange.pe",
+      "password": "28a897336769d4ff7312b5418c029c77:dfb7a1a74ba4c07f6505892d04d149bfa1ffc2ebdb9cd5bb57fbdb45dc28bb1427b918d5c0f4fb40203513fb98b44fbbe465490deac0dd574a54ca290a012bf2",
+      "role": "admin",
+      "createdAt": "2026-11-29T16:19:13.572Z"
+    },
+    {
+      "id": "85a5fc6f8af7",
+      "name": "alfonso",
+      "email": "alfonso@gmail.com",
+      "password": "342d6375cc73352b65cd1d5f0fed5630:8c2f18e942c3ef94c861c44f9cf8468b70edbae0d999931a988371c80d6b84e657257d1fc69a4a748c7b5dc02f800fb74c58e308e835c676af61a0d7283ac6dc",
+      "role": "user",
+      "createdAt": "2026-11-29T16:33:18.194Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "bano",
+      "name": "Baño",
+      "image": "/img/bano.jpg"
+    },
+    {
+      "id": "dormitorio",
+      "name": "Dormitorio",
+      "image": "/img/dormitorio.jpg"
+    },
+    {
+      "id": "herramientas",
+      "name": "Herramientas y maquinarias",
+      "image": "/img/combo.jpg"
+    },
+    {
+      "id": "electricidad",
+      "name": "Gasfitería y electricidad",
+      "image": "/img/gasfiteria.jpg"
+    },
+    {
+      "id": "pinturas",
+      "name": "Acabados y pinturas",
+      "image": "/img/pintura.jpg"
+    },
+    {
+      "id": "construccion",
+      "name": "Construcción",
+      "image": "/img/construccion.jpg"
+    },
+    {
+      "id": "cocina",
+      "name": "Cocina",
+      "image": "/img/cocina.jpg"
+    },
+    {
+      "id": "jardin",
+      "name": "Jardín y terraza",
+      "image": "/img/parrilla.jpg"
+    }
+  ],
+  "projects": [
+    {
+      "id": "c19a214f1f2a",
+      "name": "Reparaciones del hogar",
+      "image": "/img/casa.jpg",
+      "description": "Todo para arreglar y mejorar tu casa."
+    },
+    {
+      "id": "43a7b71ecad2",
+      "name": "Construcción",
+      "image": "/img/construccion.jpg",
+      "description": "Materiales y herramientas para construir."
+    },
+    {
+      "id": "c261a2b0925b",
+      "name": "Organización de espacios",
+      "image": "/img/estante.jpg",
+      "description": "Estantes y cajas para ordenar."
+    },
+    {
+      "id": "1ce2602a654b",
+      "name": "Instalaciones y mantenimiento",
+      "image": "/img/pintura.jpg",
+      "description": "Pinturas, gasfitería y electricidad."
+    }
+  ],
+  "products": [
+    {
+      "id": "bbd9b06eb432",
+      "oldPrice": 499,
+      "discount": null,
+      "rating": 4.7,
+      "reviews": 126,
+      "badge": "",
+      "description": "Potencia y precisión en tus proyectos",
+      "features": [
+        "20 V de potencia",
+        "Mandril de 3/8\"",
+        "Batería de larga duración",
+        "Diseño compacto y ligero",
+        "Ideal para hogar y trabajo"
+      ],
+      "sections": [
+        "catalogo",
+        "mas-vendidos",
+        "destacado",
+        "recomendados"
+      ],
+      "category": "herramientas",
+      "name": "Taladro Inalámbrico Orange 20V",
+      "price": 399,
+      "image": "/img/taladro.jpg"
+    },
+    {
+      "id": "b70edfccd5fa",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.7,
+      "reviews": 642,
+      "badge": "",
+      "description": "Escalera resistente y plegable.",
+      "features": [],
+      "sections": [
+        "catalogo",
+        "recomendados"
+      ],
+      "category": "construccion",
+      "name": "Escalera metálica 5 niveles",
+      "price": 129,
+      "image": "/img/escalera.jpg"
+    },
+    {
+      "id": "5924d14aaa5c",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviews": 88,
+      "badge": "NUEVO",
+      "description": "Caja resistente con organizador interno.",
+      "features": [],
+      "sections": [
+        "catalogo",
+        "novedades"
+      ],
+      "category": "herramientas",
+      "name": "Caja de herramientas Orange",
+      "price": 89,
+      "image": "/img/caja.jpg"
+    },
+    {
+      "id": "bc524ad114b0",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.2,
+      "reviews": 54,
+      "badge": "NUEVO",
+      "description": "Silla ergonómica con malla transpirable.",
+      "features": [],
+      "sections": [
+        "catalogo",
+        "novedades"
+      ],
+      "category": "dormitorio",
+      "name": "Silla de oficina",
+      "price": 249,
+      "image": "/img/silla.jpg"
+    },
+    {
+      "id": "5fde325deaaa",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.4,
+      "reviews": 31,
+      "badge": "NUEVO",
+      "description": "Escritorio de madera con cajones.",
+      "features": [],
+      "sections": [
+        "novedades"
+      ],
+      "category": "dormitorio",
+      "name": "Mesa de escritorio",
+      "price": 329,
+      "image": "/img/escritorio.jpg"
+    },
+    {
+      "id": "80d0df787080",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.5,
+      "reviews": 20,
+      "badge": "",
+      "description": "Módulo de cocina completo.",
+      "features": [],
+      "sections": [
+        "catalogo"
+      ],
+      "category": "cocina",
+      "name": "Cocina Orange",
+      "price": 1299,
+      "image": "/img/cocina.jpg"
+    },
+    {
+      "id": "dee56a67264f",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.3,
+      "reviews": 41,
+      "badge": "",
+      "description": "Ropero de madera con dos puertas.",
+      "features": [],
+      "sections": [
+        "catalogo"
+      ],
+      "category": "dormitorio",
+      "name": "Ropero Orange",
+      "price": 799,
+      "image": "/img/ropero.jpg"
+    },
+    {
+      "id": "5b50aab439ac",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.5,
+      "reviews": 77,
+      "badge": "",
+      "description": "Estante metálico de 4 niveles.",
+      "features": [],
+      "sections": [
+        "catalogo"
+      ],
+      "category": "construccion",
+      "name": "Estante organizador",
+      "price": 199,
+      "image": "/img/estante.jpg"
+    },
+    {
+      "id": "37fd86f1c581",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.6,
+      "reviews": 210,
+      "badge": "",
+      "description": "Olla de hierro fundido esmaltado.",
+      "features": [],
+      "sections": [
+        "mas-vendidos"
+      ],
+      "category": "cocina",
+      "name": "Olla Orange 24 cm",
+      "price": 159,
+      "image": "/img/olla.jpg"
+    },
+    {
+      "id": "11507cc92b9d",
+      "oldPrice": null,
+      "discount": null,
+      "rating": 4.8,
+      "reviews": 856,
+      "badge": "",
+      "description": "Pintura lavable de alto rendimiento.",
+      "features": [],
+      "sections": [
+        "recomendados",
+        "mas-vendidos"
+      ],
+      "category": "pinturas",
+      "name": "Pintura látex Blanco 4L",
+      "price": 69,
+      "image": "/img/pintura.jpg"
+    },
+    {
+      "id": "6965a4496875",
+      "oldPrice": 699,
+      "discount": 25,
+      "rating": 4.4,
+      "reviews": 39,
+      "badge": "",
+      "description": "Mesa de madera con 4 sillas.",
+      "features": [],
+      "sections": [
+        "promociones"
+      ],
+      "category": "cocina",
+      "name": "Juego de comedor 4 sillas",
+      "price": 529,
+      "image": "/img/comedor.jpg"
+    },
+    {
+      "id": "510d516cc26a",
+      "oldPrice": 629,
+      "discount": 30,
+      "rating": 4.5,
+      "reviews": 63,
+      "badge": "",
+      "description": "Parrilla con ruedas y repisa lateral.",
+      "features": [],
+      "sections": [
+        "promociones"
+      ],
+      "category": "jardin",
+      "name": "Parrilla de acero 55 cm",
+      "price": 439,
+      "image": "/img/parrilla.jpg"
+    },
+    {
+      "id": "03a92e2e92ec",
+      "oldPrice": 650,
+      "discount": null,
+      "rating": 4.8,
+      "reviews": 45,
+      "badge": "",
+      "description": "¿Qué incluye?",
+      "features": [
+        "Taladro + accesorios",
+        "Caja de herramientas",
+        "Herramientas manuales",
+        "Productos complementarios",
+        "Precio especial del combo"
+      ],
+      "sections": [
+        "combos"
+      ],
+      "category": "herramientas",
+      "name": "Combo Orange",
+      "price": 499,
+      "image": "/img/combo.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "72adb04951d4",
+      "userId": "85a5fc6f8af7",
+      "userName": "alfonso",
+      "items": [
+        {
+          "id": "6965a4496875",
+          "name": "Juego de comedor 4 sillas",
+          "price": 529,
+          "qty": 1
+        },
+        {
+          "id": "dee56a67264f",
+          "name": "Ropero Orange",
+          "price": 799,
+          "qty": 1
+        }
+      ],
+      "total": 1328,
+      "createdAt": "2026-11-29T16:33:48.308Z"
+    },
+    {
+      "id": "20b1cc74e97b",
+      "userId": "85a5fc6f8af7",
+      "userName": "alfonso",
+      "items": [
+        {
+          "id": "bbd9b06eb432",
+          "name": "Taladro Inalámbrico Orange 20V",
+          "price": 399,
+          "qty": 1
+        }
+      ],
+      "total": 399,
+      "createdAt": "2026-11-29T16:40:16.785Z"
+    }
+  ]
+}
